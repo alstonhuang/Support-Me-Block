@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support-Me-Block Playground</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            margin: 0;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            padding: 40px;
+            padding-bottom: 100px;
+        }
+
+        .section {
+            max-width: 800px;
+            margin: 0 auto 60px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .demo-box {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 12px;
+        }
+
+        code {
+            background: #1e293b;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #38bdf8;
+        }
+
+        pre {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="section">
+        <h1>Support-Me-Block 🧩</h1>
+        <p>一個極輕量、具備玻璃擬態美學的隨插即用贊助組件。</p>
+    </div>
+
+    <!-- Mode: Inline -->
+    <div class="section">
+        <h2>Mode: Inline (嵌入式)</h2>
+        <p>適合放在部落格文章末尾或側邊欄。</p>
+        <div class="demo-box">
+            <support-me mode="inline" text="喜歡這篇文章嗎？贊助我一杯咖啡吧！" paypal="alstonhuang" buymecoffee="alston"></support-me>
+        </div>
+        <pre>&lt;support-me mode="inline" text="..." paypal="..." buymecoffee="..."&gt;&lt;/support-me&gt;</pre>
+    </div>
+
+    <!-- Mode: Sticky -->
+    <div class="section">
+        <h2>Mode: Sticky (吸附式)</h2>
+        <p>會自動吸附在頁面底部（見頁面底端）。</p>
+        <support-me mode="sticky" text="☕️ 贊助開發者" paypal="alstonhuang" buymecoffee="alston"></support-me>
+        <pre>&lt;support-me mode="sticky" text="..." ...&gt;&lt;/support-me&gt;</pre>
+    </div>
+
+    <!-- Mode: FAB (Default) -->
+    <div class="section">
+        <h2>Mode: FAB (懸浮按鈕 - 預設)</h2>
+        <p>右下角的圓形按鈕，點擊後展開選項。</p>
+        <support-me paypal="alstonhuang" buymecoffee="alston"></support-me>
+        <pre>&lt;support-me paypal="..." buymecoffee="..."&gt;&lt;/support-me&gt;</pre>
+    </div>
+
+    <script src="support-me.js"></script>
+</body>
+
+</html>
